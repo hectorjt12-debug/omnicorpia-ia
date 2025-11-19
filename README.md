@@ -1,28 +1,34 @@
-# profile
-json
+# Estructura mínima para desplegar en Vercel
+omnicorp-ia/
+├── apps/
+│ └── web-app/
+│ ├── pages/
+│ │ └── index.js
+│ └── public/
+│ └── logo.png
+├── package.json
+└── vercel.json
 
+## Archivos base
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-⌄
-⌄
-⌄
-⌄
-⌄
+### `package.json`
+```json
 {
+  "name": "omnicorp-ia",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}
+{
+vercel.json
   "version": 2,
   "builds": [
     {
@@ -38,22 +44,7 @@ json
   ]
 }
 apps/web-app/pages/index.js
-jsx
-
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-⌄
+apps/web-app/pages/index.js
 import Head from 'next/head'
 
 export default function Home() {
@@ -66,4 +57,4 @@ export default function Home() {
     </div>
   )
 }
-apps/web-app/public/logo.pngEstructura mínima para desplegar en Vercel
+apps/web-app/public/logo.png
